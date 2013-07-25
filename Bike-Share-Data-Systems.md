@@ -1,12 +1,57 @@
+# About this page
 This is a listing of Bike Share data portals. It should list the city, link to the data system and outline the data currently provided.
-* Columbus, OH
-** http://www.cogobikeshare.com
-* Chicago, IL
-* New York City, NY
-* Chattanooga, TN
-* Boston / Cambridge, MA
-* Washington DC Metro Area
-* Melbourne, AU
-* Paris, France
-* Berlin, Germany
-* London, UK
+
+# Alta Run Systems
+
+## US Locations
+
+### Columbus, OH
+* Website: http://www.cogobikeshare.com
+* Systems Data Page: Null
+* Data being shared: Null
+
+### Chicago, IL
+* Website: http://www.divvybikes.com
+* Systems Data Page: Null
+* Data being shared: Null
+
+### New York City, NY
+* Website: http://www.citibikenyc.com/
+* Systems Data Page: http://www.citibikenyc.com/system-data
+* Data being shared: Trips, Miles, Membership/Passes
+
+### Chattanooga, TN
+* Website: http://www.bikechattanooga.com
+* Systems Data Page: http://hubwaydatachallenge.org
+* Data being shared: Null
+
+### Metro Boston / Brookline / Cambridge / Summerville, MA
+* Website: http://www.thehubway.com
+* Systems Data Page: http://hubwaydatachallenge.org/data-api/
+* Data being shared: Via API or Bulk download - Station, Trip, Station Capacity, Station Status
+
+### Washington DC Metro Area
+* Website: http://www.capitalbikeshare.com
+* Systems Data Page: http://www.capitalbikeshare.com/system-data and  http://cabidashboard.ddot.dc.gov/CaBiDashboard/#Home
+* Data being shared: Survey Data, Ridership, Fleet Performance and Safety, Customer Service, Membership
+
+## International Locations
+
+### Melbourne, AU
+* Website: http://www.melbournebikeshare.com.au/
+* Systems Data Page: Null
+* Data being shared: Null
+
+# Other Bike Share Systems and their data portal
+A listing of bike share systems can be located at < http://en.wikipedia.org/wiki/List_of_bicycle_sharing_systems >. The App Bicyclette has a good listing of over 50 Bike share JSON end points < https://github.com/n-b/Bicyclette/blob/master/Cities.md >.
+
+### Paris, France
+* Website: http://www.velib.paris.fr
+* Systems Data Page: https://developer.jcdecaux.com/#/home
+* Data being shared: Station, Contract
+
+### London, UK
+* Website: http://www.tfl.gov.uk/roadusers/cycling/14808.aspx
+* Wikipedia page: http://en.wikipedia.org/wiki/Barclays_Cycle_Hire
+* Systems Data Page: http://www.tfl.gov.uk/roadusers/cycling/20389.aspx
+* Data being shared: Null
