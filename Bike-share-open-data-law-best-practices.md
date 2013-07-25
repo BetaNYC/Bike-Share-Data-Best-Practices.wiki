@@ -1,6 +1,6 @@
 This is a listing of bike share open data law best practices. Please list cities and link to law.
 
-Currently, the bill asks for...
+## Currently, the bill asks for...
 
 ### Trip Duration Data
 * start date and time, 
@@ -10,7 +10,7 @@ Currently, the bill asks for...
 * bike number
 * membership type
 
-The bill should include...
+## The bill should include...
 
 ### Station Information (Looking to Paris)
 * Station Number
