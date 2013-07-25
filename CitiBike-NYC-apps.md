@@ -1,4 +1,6 @@
-In leu of an official CitiBike open data portal. Citizens are building open data systems. This is a collection of Citi Bike NYC apps or tools.
+In leu of an official CitiBike open data portal. Citizens are building their own open data systems. This is a collection of official and unofficial CitiBike NYC apps or tools.
+
+## Citizen Built Tools
 
 * [CitiBike Heat Map](http://experimenting.alastair.is/citibike/) by Alastair Coote
 * [CitiBike Stats](https://sites.google.com/site/citibikestats/) by Greg Stren
@@ -11,12 +13,14 @@ In leu of an official CitiBike open data portal. Citizens are building open data
 * [Citibike Availability Visualized](https://github.com/jackrusher/citibikes) by Jack Rusher
 * [Citibike Node.js wrapper](https://github.com/KevinTCoughlin/citibike/) by Kevin Coughlin
 
-NYC Government or Bike Share NYC LLC Data Feeds
+## NYC Government or Bike Share NYC LLC Data Feeds
+
 * [Official CitiBike System Map](https://www.citibikenyc.com/stations)
 * [Official CitiBike System Data](https://www.citibikenyc.com/system-data)
 * [NYC Department of Transportation Bicycle Data Collection](http://www.nyc.gov/html/dot/html/about/datafeeds.shtml#Bikes)
 
-Mobile apps
+## Mobile apps
+
 * Official CitiBike App (iOS)
 * Bicyclette by Nicolas Bouilleaud (iOS)
 * NYC BikeShare by Pliable Matter (iOS)
