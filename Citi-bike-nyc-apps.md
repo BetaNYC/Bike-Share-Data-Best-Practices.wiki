@@ -15,4 +15,10 @@ NYC Government or Bike Share NYC LLC Data Feeds
 * [Official CitiBike System Map](https://www.citibikenyc.com/stations)
 * [Official CitiBike System Data](https://www.citibikenyc.com/system-data)
 * [NYC Department of Transportation Bicycle Data Collection](http://www.nyc.gov/html/dot/html/about/datafeeds.shtml#Bikes)
-* 
+
+Mobile apps
+* Official CitiBike App (iOS)
+* Bicyclette by Nicolas Bouilleaud (iOS)
+* NYC BikeShare by Pliable Matter (iOS)
+* Spotcycle by 8D Technologies (iOS)
+* CycleFinder by PBSC Urban Solutions (iOS)
