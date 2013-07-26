@@ -29,12 +29,12 @@ This is a listing of bike share open data law best practices. To improve this pa
 * Law should take effective immediately, with 30 days for the first disclosure of data, and 90 Days to implement API access to the data.
 
 ### Frequency of Data Refresh
-* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface) as defined by Local Law 11 of 2012, section 23-505.
+* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface) as defined by [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml), section 23-505.
 
 ### Format of the data
 * A website and a commonly available non-proprietary format via programatic access. (As defined via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml) Section 23-501)
-* All Citi Bike data should fall under compliance of Local Law 11 of 2012's 23-502.
-* Data set policy and technical standards should fall inline with Local Law 11 of 2012's 23-505. 
+* All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502.
+* Data set policy and technical standards should fall inline with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-505. 
 
 
 ### Station Information (Looking to Paris)
@@ -83,10 +83,10 @@ This is a listing of bike share open data law best practices. To improve this pa
 ## Other NYC Bike Data that should be open as part of the NYC bike ecosystem.
 
 ### City Bike Map Data
-* No license on map and its data.
-* Bicycle Route surface quality.
-* Bicycle Routes in an open standard.
-* (Consider this) Bicycle Routes via an API.
+* There should be no copyright license on the NYC Bike map and its data.
+* Bicycle Route surface quality should be published.
+* Bicycle Routes should be published in an open standard in compliance with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml).
+* (Consider this) Bicycle Routes via an API as indicated via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml).
 
 ### Bike Parking
 * Bicycle Parking Racks location and capacity.
