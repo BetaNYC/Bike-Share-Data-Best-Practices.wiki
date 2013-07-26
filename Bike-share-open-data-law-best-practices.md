@@ -2,6 +2,9 @@ This is a listing of bike share open data law best practices. To improve this pa
 
 ## Currently, the bill asks for...
 
+### Frequency of Data Refresh
+* Quarterly
+
 ### Trip Duration Data
 * start date and time, 
 * end date and time
@@ -11,6 +14,9 @@ This is a listing of bike share open data law best practices. To improve this pa
 * membership type
 
 ## The bill should include...
+
+### Frequency of Data Refresh
+* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface)
 
 ### Station Information (Looking to Paris)
 * Station Number
