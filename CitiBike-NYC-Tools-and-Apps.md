@@ -20,7 +20,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [Official CitiBike System Data](https://www.citibikenyc.com/system-data)
 * [NYC Department of Transportation Bicycle Data Collection](http://www.nyc.gov/html/dot/html/about/datafeeds.shtml#Bikes)
 
-## Mobile apps
+## CitiBike Mobile apps
 
 * Official CitiBike App (iOS)
 * Bicyclette by Nicolas Bouilleaud (iOS)
