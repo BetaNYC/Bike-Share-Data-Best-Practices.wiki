@@ -1,17 +1,17 @@
-This is a listing of bike share open data law best practices. To improve this page, research other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and integrate the best practices into this page. Don't forget to cite which cities you are pulling from.
+This is a listing of bike share open data law best practices. To improve this page, research other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and integrate the best practices into this page. Don't forget to cite which cities you are pulling from. If you are interested in looking at a sample bike share data schema, visit [[Bike Share Open Data Schema]].
 
-## Currently, the bill asks for...
+# Currently, the bill asks for...
 
-### When it should take affect
+## When it should take affect
 * 90 Days, with 90 Days after 1 Jan 2014 being the first day data is required to be published.
 
-### Frequency of Data Refresh
+## Frequency of Data Refresh
 * Quarterly
 
-### Format of the data
+## Format of the data
 * a commonly available non-proprietary format or spreadsheet format that is suitable for analysis
 
-### Trip Duration Data
+## Trip Duration Data
 * start date and time, 
 * end date and time
 * start station
@@ -23,49 +23,55 @@ This is a listing of bike share open data law best practices. To improve this pa
 ***
 
 
-## The bill should include...
+# The bill should read and include...
 
-### When it should take affect
-* Law should take effective immediately, with 30 days for the first disclosure of data, and 90 Days to implement API access to the data.
+## When it should take affect
+* Law should take effective immediately. Within 30 days of passing, the first disclosure of data (a subset of data should be prioritized). Within 90 Days of passing, all data should be available in download. Within 120 days, implementation of an API. If these deadlines are unachievable, a report must tell the public a timeline for access to this data.
 
-### Frequency of Data Refresh
+## Frequency of Data Refresh
 * As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface) as defined by [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml), section 23-505.
 
-### Format of the data
-* A website and a commonly available non-proprietary format via programatic access. (As defined via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml) Section 23-501)
-* All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502.
+## Format of the data
+* A website and a commonly available non-proprietary format via programatic access, as defined via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml) Section 23-501.
+* All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502 license.
 * Data set policy and technical standards should fall inline with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-505. 
+
+## System Data
 
 ### Trip Duration Data (Looking at Boston)
 * Trip ID
 * Start date and time 
 * End date and time
-* start station location
-* end station location
-* bike number
+* Start station location
+* End station location
+* Bike number
 * membership type
-* zipcode of ride (of registered user)
-* age of rider (of registered user)
-* gender of rider (of registered user)
+* Zipcode of ride (of registered user)
+* Age of rider (of registered user)
+* Gender of rider (of registered user)
 
 
-### Station Information (Looking to Paris)
+### Station Information, Status, & Capacity (Looking to Paris)
 * Station Number
 * Station Name
 * Station Address
 * Station Position (lat / Lng)
-* Station Payment Terminal Availability
-* Installed Date (Looking at Boston)
+* Station Payment Terminal Availability - Does the station have the ability to process credit/debit cards.
+* Station Terminal Availability - Is the terminal working
 * Installed Status - Yes / No (Looking at Boston)
+* Installed Date (Looking at Boston)
+* Removal Date
 * Installed Type - Permeant / Temporary  (Looking at Boston)
-
-### Station Status & Capacity (Looking to Paris)
+* Station Public - If the bike is available to the general public. For bike stations that are part of the system but are locked off to the public. Industrial, Police, or Military installations.
 * Station Status (Open / Closed)
-* Station Stands
+* Station Stands Total
 * Station Stands Available
 * Bikes Available
-* Last update from station
 * Broken Bikes at station
+* Last communication with central server.
+* Last update from station.
+
+## Performance Data
 
 ### Ridership (Looking to DC)
 * Number of trips per Month
