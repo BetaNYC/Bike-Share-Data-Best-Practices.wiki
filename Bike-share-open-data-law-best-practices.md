@@ -36,6 +36,16 @@ This is a listing of bike share open data law best practices. To improve this pa
 * All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502.
 * Data set policy and technical standards should fall inline with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-505. 
 
+### Trip Duration Data
+* start date and time 
+* end date and time
+* start station
+* end station
+* bike number
+* membership type
+* age of rider
+* gender of rider
+
 
 ### Station Information (Looking to Paris)
 * Station Number
