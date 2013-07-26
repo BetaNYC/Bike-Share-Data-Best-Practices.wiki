@@ -2,8 +2,14 @@ This is a listing of bike share open data law best practices. To improve this pa
 
 ## Currently, the bill asks for...
 
+### When it should take affect
+* 90 Days, with 90 Days after 1 Jan 2014 being the first day data is required to be published.
+
 ### Frequency of Data Refresh
 * Quarterly
+
+### Format of the data
+* a commonly available non-proprietary format or spreadsheet format that is suitable for analysis
 
 ### Trip Duration Data
 * start date and time, 
@@ -13,10 +19,23 @@ This is a listing of bike share open data law best practices. To improve this pa
 * bike number
 * membership type
 
+
+***
+
+
 ## The bill should include...
 
+### When it should take affect
+* Law should take effective immediately, with 30 days for the first disclosure of data, and 90 Days to implement API access to the data.
+
 ### Frequency of Data Refresh
-* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface)
+* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface) as defined by Local Law 11 of 2012, section 23-505.
+
+### Format of the data
+* A website and a commonly available non-proprietary format via programatic access. (As defined via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml) Section 23-501)
+* All Citi Bike data should fall under compliance of Local Law 11 of 2012's 23-502.
+* Data set policy and technical standards should fall inline with Local Law 11 of 2012's 23-505. 
+
 
 ### Station Information (Looking to Paris)
 * Station Number
