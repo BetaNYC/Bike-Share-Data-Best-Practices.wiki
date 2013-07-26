@@ -44,6 +44,7 @@ This is a listing of bike share open data law best practices. To improve this pa
 * end station location
 * bike number
 * membership type
+* zipcode of ride (of registered user)
 * age of rider (of registered user)
 * gender of rider (of registered user)
 
