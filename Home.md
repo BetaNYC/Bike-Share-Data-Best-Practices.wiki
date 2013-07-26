@@ -7,6 +7,6 @@ As active cyclists and open data nurds, we want to ensure that NYC has the best 
 Over the next few months, the [BetaNYC](http://meetup.com/betanyc) and #BikeNYC community will be engaging with the City Council to ensure that we have the best possible outcome.
 
 ## 1 - Document - [[Bike Share Open Data Law Best Practices]] and ensure that NYC has the best law.
-## 2 - Document - [[CitiBike NYC apps]] - Citizen built CitiBike open data tools and official data endpoints. 
+## 2 - Document - [[CitiBike NYC Tools and Apps]] - Citizen built CitiBike open data tools and official data endpoints. 
 ## 3 - Research - Other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and distill this info into [[Bike Share Open Data Law Best Practices]]
 ## 4 - Improve - [Edit NYC's Bike Share Open Data Law](https://github.com/noneck/CitiBike-OpenData-Law/blob/master/Int%201117-2013.txt)
