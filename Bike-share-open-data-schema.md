@@ -40,7 +40,7 @@ Based off of [Hubway Data Visualization Challenge](http://hubwaydatachallenge.or
 * Last update received from station. - "latestUpdateTime: Last update received from station."
 
 ## Bike Hire Fare
-TBL
+TBD
 
 ## Bike Rack Location
 * XML Lead - "CycleRack"
