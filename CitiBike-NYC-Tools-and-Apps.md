@@ -13,6 +13,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [Citibike Availability Visualized](https://github.com/jackrusher/citibikes) by Jack Rusher
 * [Citibike Node.js wrapper](https://github.com/KevinTCoughlin/citibike/) by Kevin Coughlin
 * [Citibike ruby gem wrapper](https://github.com/edgar/citibikenyc) by Edgar Gonzalez
+* [A simple dashboard showing the status for selected CitibikeNYC stations](http://github.com/edgar/citibikenyc_dashboard) by Edgar Gonzalez
 
 ## NYC Government or Bike Share NYC LLC Data Feeds
 
