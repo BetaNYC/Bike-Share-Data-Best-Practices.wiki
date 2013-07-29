@@ -1,6 +1,6 @@
 In leu of an official CitiBike open data portal. Citizens are building their own open data systems. This is a collection of official and unofficial CitiBike NYC apps or tools.
 
-## Citizen Built Tools
+## Citibike Citizen Built Tools
 
 * [CitiBike Heat Map](http://experimenting.alastair.is/citibike/) by Alastair Coote
 * [CitiBike Stats](https://sites.google.com/site/citibikestats/) by Greg Stren
@@ -28,3 +28,4 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * NYC BikeShare by Pliable Matter (iOS)
 * Spotcycle by 8D Technologies (iOS)
 * CycleFinder by PBSC Urban Solutions (iOS)
+
