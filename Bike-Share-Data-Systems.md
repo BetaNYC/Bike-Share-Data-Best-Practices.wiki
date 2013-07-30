@@ -53,5 +53,5 @@ A listing of bike share systems can be located at < http://en.wikipedia.org/wiki
 ### London, UK
 * Website: http://www.tfl.gov.uk/roadusers/cycling/14808.aspx
 * Wikipedia page: http://en.wikipedia.org/wiki/Barclays_Cycle_Hire
-* Systems Data Page: http://www.tfl.gov.uk/roadusers/cycling/20389.aspx
+* Systems Data Page: http://www.tfl.gov.uk/roadusers/cycling/20389.aspx or http://borisapi.heroku.com or http://data.london.gov.uk/datastore/applications/cycle-hire-realtime-data-api
 * Data being shared: Null
