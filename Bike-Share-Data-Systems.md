@@ -39,8 +39,8 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 
 ### Melbourne, AU
 * Website: http://www.melbournebikeshare.com.au/
-* Systems Data Page: Null
-* Data being shared: Null
+* Systems Data Page: http://www.melbournebikeshare.com.au/stationmap/data
+* Data being shared: Station
 
 # Other Bike Share Systems and their data portal
 A listing of bike share systems can be located at < http://en.wikipedia.org/wiki/List_of_bicycle_sharing_systems >. The App Bicyclette has a good listing of over 50 Bike share JSON end points < https://github.com/n-b/Bicyclette/blob/master/Cities.md >.
@@ -54,3 +54,4 @@ A listing of bike share systems can be located at < http://en.wikipedia.org/wiki
 * Website: http://www.tfl.gov.uk/roadusers/cycling/14808.aspx
 * Wikipedia page: http://en.wikipedia.org/wiki/Barclays_Cycle_Hire
 * Systems Data Page: http://www.tfl.gov.uk/roadusers/cycling/20389.aspx or http://borisapi.heroku.com or http://data.london.gov.uk/datastore/applications/cycle-hire-realtime-data-api
+* Data being shared: Station
