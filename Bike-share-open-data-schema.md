@@ -16,14 +16,17 @@ Based off of [Hubway Data Visualization Challenge](http://hubwaydatachallenge.or
 * gender of member (of registered user) - "gender: gender of user"
 
 ## Station Information
- Based off of [Hubway XML feed](http://thehubway.com/data/stations/bikeStations.xml) and [JCDecaux Developer Portal](https://developer.jcdecaux.com/#/opendata/vls?page=dynamic) this is a proposed schema for station information, status, and capacity.
+ Based off of [Hubway XML feed](http://thehubway.com/data/stations/bikeStations.xml) and [JCDecaux Developer Portal](https://developer.jcdecaux.com/#/opendata/vls?page=dynamic) this is a proposed schema for station information, status, and capacity. A
 
-* XML Lead - "Station"
 * Station ID / Number - "ID"
 * Station Name - "terminalName"
-* Station Address - "terminalAddress"
+* Station Address - "terminalAddress1"
+* Station Address - "terminalAddress2"
+* Station City - "terminalCity"
+* Station Postal Code - "postalCode"
 * Station Position (lat) - "lat: station latitude"
 * Station Position (Lng) - "lng: station longitude"
+* Station Altitude - "altitude"
 * Station Payment Terminal Availability - "terminalBanking: Indicates if there is a 'banking' terminal"
 * Station Payment Terminal Status - "terminalLocked: indicates whether station's payment terminal is locked."
 * Station Status - "terminalStatus: open or closed."
@@ -54,4 +57,3 @@ TBD
 * Rack Type - "temporary: Logical, indicates whether station is temporary."
 * Rack Removal Date - "removalDate"
 * Rack Total - "nbCapacity: Number of stands at station."
-
