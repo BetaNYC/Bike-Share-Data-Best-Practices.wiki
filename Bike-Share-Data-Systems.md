@@ -32,7 +32,7 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 
 ### Washington DC Metro Area
 * Website: http://www.capitalbikeshare.com
-* Systems Data Page: http://www.capitalbikeshare.com/system-data and  http://cabidashboard.ddot.dc.gov/CaBiDashboard/#Home
+* Systems Data Page: http://www.capitalbikeshare.com/system-data and  http://cabidashboard.ddot.dc.gov/CaBiDashboard/#Home and http://www.capitalbikeshare.com/data/stations/bikeStations.xml
 * Data being shared: Survey Data, Ridership, Fleet Performance and Safety, Customer Service, Membership
 
 ## International Locations
@@ -54,4 +54,3 @@ A listing of bike share systems can be located at < http://en.wikipedia.org/wiki
 * Website: http://www.tfl.gov.uk/roadusers/cycling/14808.aspx
 * Wikipedia page: http://en.wikipedia.org/wiki/Barclays_Cycle_Hire
 * Systems Data Page: http://www.tfl.gov.uk/roadusers/cycling/20389.aspx or http://borisapi.heroku.com or http://data.london.gov.uk/datastore/applications/cycle-hire-realtime-data-api
-* Data being shared: Null
