@@ -16,7 +16,7 @@ Based off of [Hubway Data Visualization Challenge](http://hubwaydatachallenge.or
 * gender of member (of registered user) - "gender: gender of user"
 
 ## Station Information
- Based off of [Hubway XML feed](http://thehubway.com/data/stations/bikeStations.xml) and [JCDecaux Developer Portal](https://developer.jcdecaux.com/#/opendata/vls?page=dynamic) this is a proposed schema for station information, status, and capacity. A
+ Based off of [Hubway XML feed](http://thehubway.com/data/stations/bikeStations.xml) and [JCDecaux Developer Portal](https://developer.jcdecaux.com/#/opendata/vls?page=dynamic) this is a proposed schema for station information, status, and capacity. Noel has started a [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AiCaCfWltKOudERkSHc4cVdvanNXWDNDdF9SeGZ2X0E&usp=sharing) to document some of the variables seen in schemas around the world.
 
 * Station ID / Number - "ID"
 * Station Name - "terminalName"
