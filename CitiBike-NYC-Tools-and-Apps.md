@@ -14,6 +14,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [Citibike Node.js wrapper](https://github.com/KevinTCoughlin/citibike/) by Kevin Coughlin
 * [Citibike ruby gem wrapper](https://github.com/edgar/citibikenyc) by Edgar Gonzalez
 * [A dashboard showing the status for selected CitibikeNYC stations](http://github.com/edgar/citibikenyc_dashboard) by Edgar Gonzalez
+* [BikeShare.me](http://bikeshare.me) by Chris Zarate (mobile-optimized availability dashboard)
 
 ## NYC Government or Bike Share NYC LLC Data Feeds
 
@@ -28,4 +29,3 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * NYC BikeShare by Pliable Matter (iOS)
 * Spotcycle by 8D Technologies (iOS)
 * CycleFinder by PBSC Urban Solutions (iOS)
-
