@@ -8,6 +8,8 @@ Over the next few months, the [BetaNYC](http://meetup.com/betanyc) and #BikeNYC 
 
 In addtion to this repo/wiki, several [CitiBike / bikeNYC hackers partisipate in a Google Group](https://groups.google.com/forum/#!forum/citibike-hackers).
 
+***
+
 ## 1 - Document - [[Bike Share Open Data Law Best Practices]] and ensure that NYC has the best law.
 ## 2 - Document - [[CitiBike NYC Tools and Apps]] - Citizen built CitiBike open data tools and official data endpoints. 
 ## 3 - Research - Other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and distill this info into [[Bike Share Open Data Law Best Practices]]
