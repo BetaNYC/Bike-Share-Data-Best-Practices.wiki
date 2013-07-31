@@ -1,4 +1,4 @@
-In leu of an official CitiBike open data portal. Citizens are building their own open data systems. This is a collection of official and unofficial CitiBike NYC apps or tools. (_On [[Bike Share data tools and visualizations]] you will find a collection of other bike share tools and apps. A majority of them are open source._) 
+In leu of an official CitiBike open data portal. Citizens are building their own open data systems. This is a collection of official and unofficial CitiBike NYC apps or tools. ( _On [[Bike Share data tools and visualizations]] you will find a collection of other bike share tools and apps. A majority of them are open source._ ) 
 
 ## Citibike Citizen Built Tools
 
