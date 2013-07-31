@@ -3,7 +3,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 ## Citibike Citizen Built Tools
 
 * [CitiBike Heat Map](http://experimenting.alastair.is/citibike/) by Alastair Coote
-* [CitiBike Stats](https://sites.google.com/site/citibikestats/) by Greg Stren
+* [CitiBike Stats](https://sites.google.com/site/citibikestats/) by Greg Estren
 * [CitiBikeData.com](http://citibikedata.com/) by Paddy Mullen
 * [data.citibik.es](http://data.citibik.es/) by Abe Stanway
 * [Personal CitiBike Data tool](https://github.com/yahelc/personal-citibike-data)
