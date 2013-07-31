@@ -16,6 +16,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [A dashboard showing the status for selected CitibikeNYC stations](http://github.com/edgar/citibikenyc_dashboard) by Edgar Gonzalez
 * [BikeShare.me](http://bikeshare.me) by Chris Zarate (mobile-optimized availability dashboard)
 * [Citibike Aggregator](https://github.com/adamldavid/citibike_aggregator) by Adam David 
+* [WideWorld](http://wideworld.media.mit.edu/nyc) by Adam Gluck a multi-modal tool for Citibike and Subway
 
 ## NYC Government or Bike Share NYC LLC Data Feeds
 
