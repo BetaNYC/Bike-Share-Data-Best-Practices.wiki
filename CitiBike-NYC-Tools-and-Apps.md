@@ -17,6 +17,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [BikeShare.me](http://bikeshare.me) by Chris Zarate (mobile-optimized availability dashboard)
 * [Citibike Aggregator](https://github.com/adamldavid/citibike_aggregator) by Adam David 
 * [WideWorld](http://wideworld.media.mit.edu/nyc) by Adam Gluck a multi-modal tool for Citibike and Subway
+* [Bike and Station Usage Vizualization](http://jehiah.cz/citibikenyc) by Jehiah Czebotar
 
 ## NYC Government or Bike Share NYC LLC Data Feeds
 
