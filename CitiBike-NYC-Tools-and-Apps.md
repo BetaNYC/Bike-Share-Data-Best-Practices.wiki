@@ -19,6 +19,8 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [WideWorld](http://wideworld.media.mit.edu/nyc) by Adam Gluck a multi-modal tool for Citibike and Subway
 * [Bike and Station Usage Visualization](http://jehiah.cz/citibikenyc) by Jehiah Czebotar
 * [HTML5 App. Nice docks map. Share your rides with your friends](http://nycbikeplus.com) by Fabrizio Giordano
+* [Heatmap showing availability/docks](http://www.peterdrier.com/citiheat/) by Peter Drier
+* [Aggregated System level Data](https://docs.google.com/spreadsheet/ccc?key=0Aqw90KpnHC73dHBZVlhtZF9vOS0tVUhTOEtWT1YzTlE&usp=sharing) by Peter Drier
 
 ## NYC Government or Bike Share NYC LLC Data Feeds
 
