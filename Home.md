@@ -10,7 +10,7 @@ In addtion to this repo/wiki, several [CitiBike / bikeNYC hackers partisipate in
 
 ***
 
-## 1 - Document - [[Bike Share Open Data Asks]] and ensure that NYC has the best law.
+## 1 - Document - [[Bike Share Open Data Desires]] and ensure that NYC has the best law.
 ## 2 - Document - [[CitiBike NYC Tools and Apps]] - Citizen built CitiBike open data tools and official data endpoints. 
-## 3 - Research - Other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and distill this info into [[Bike Share Open Data Law Best Practices]]
+## 3 - Research - Other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and distill this info into [[Bike Share Open Data Desires]]
 ## 4 - Improve - [Edit NYC's Bike Share Open Data Law](https://github.com/noneck/CitiBike-OpenData-Law/blob/master/Int%201117-2013.txt)
