@@ -4,13 +4,15 @@
 Based off of [Hubway Data Visualization Challenge](http://hubwaydatachallenge.org), this is a proposed version of the trip duration schema. 
 
 * Key Lead - "Ride"
+ * why "Ride" and not "Trip" ?
 * Trip ID - "ID"
 * Start date and time - "start_date: start date of trip with date and time"
 * Start station location - "start_station: station id of start station"
 * End date and time - "end_date: end date of trip with date and time"
 * End station location - "end_station_id: station id of end station"
 * Bike number - "bike_nr: id of bicycle used"
-* Membership type - "subscription_type: (should be cognizant of varying membership types)"
+* Membership type - "subscription_type: (should be cognizant of varying membership types)" 
+ * Can use special types for Repair, Rebalancing, Retirement (dead bike)
 * Zipcode of member (of registered user) - "zip_code: zipcode of user"
 * age of member (of registered user) - "birth_date: birth year of user"
 * gender of member (of registered user) - "gender: gender of user"
@@ -19,6 +21,7 @@ Based off of [Hubway Data Visualization Challenge](http://hubwaydatachallenge.or
  Based off of [Hubway XML feed](http://thehubway.com/data/stations/bikeStations.xml) and [JCDecaux Developer Portal](https://developer.jcdecaux.com/#/opendata/vls?page=dynamic) this is a proposed schema for station information, status, and capacity. Noel has started a [spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AiCaCfWltKOudERkSHc4cVdvanNXWDNDdF9SeGZ2X0E&usp=sharing) to document some of the variables seen in schemas around the world.
 
 * Key Lead - "terminal"
+ * Why "terminal" and not "station"?  
 * Station ID / Number - "ID"
 * Station Name - "terminalName"
 * Station Address - "terminalAddress1"
