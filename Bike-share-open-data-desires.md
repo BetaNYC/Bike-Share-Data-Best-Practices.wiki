@@ -23,7 +23,10 @@ This is a listing of bike share open data law best practices. To improve this pa
 ***
 
 
-# The bill should read and include...
+# The bill should be asking for...
+
+## First...
+The bill shouldn't legislate specific formats. The bill should bring CitiBike Data (Availability, Performance,  Usage, and Historical) into line with the City's existing open data law, [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml).   
 
 ## When it should take affect
 * Law should take effective immediately. Within 30 days of passing, the first disclosure of data (a subset of data should be prioritized). Within 90 Days of passing, all data should be available in download. Within 120 days, implementation of an API. If these deadlines are unachievable, a report must tell the public a timeline for access to this data.
@@ -36,7 +39,9 @@ This is a listing of bike share open data law best practices. To improve this pa
 * All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502 license.
 * Data set policy and technical standards should fall inline with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-505. 
 
-## System Data
+## System Data we would like to see...
+
+### In general, we would like historical data since the program launched.
 
 ### Trip Duration Data (Looking at Boston)
 * Trip ID
