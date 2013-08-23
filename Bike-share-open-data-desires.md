@@ -1,4 +1,4 @@
-This is a listing of bike share open data law best practices. To improve this page, research other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and integrate the best practices into this page. Don't forget to cite which cities you are pulling from. If you are interested in looking at a sample bike share data schema, visit [[Bike Share Open Data Schema]].
+This is a listing of bike share open data best practices and desires. To improve this page, research other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and integrate insights into this page. Don't forget to cite which cities are leading the way. If you are interested in looking at a sample bike share data schema, visit [[Bike Share Open Data Schema]].
 
 # Currently, the bill asks for...
 
