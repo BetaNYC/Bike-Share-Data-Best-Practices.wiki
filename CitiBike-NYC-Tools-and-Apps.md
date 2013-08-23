@@ -40,3 +40,6 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 ## BikeNYC apps
 
 * [Ride the City](http://www.ridethecity.com)
+
+## Safety Data
+* [NYC CrashMapper](http://nyc.crashmapper.com/about)
