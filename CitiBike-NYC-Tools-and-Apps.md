@@ -36,6 +36,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * NYC BikeShare by Pliable Matter (iOS)
 * Spotcycle by 8D Technologies (iOS)
 * CycleFinder by PBSC Urban Solutions (iOS)
+* [NYC Bike Plus App](http://nyc.bikeplusapp.com) by Fabrizio Giordano (HTML5)
 
 ## BikeNYC apps
 
