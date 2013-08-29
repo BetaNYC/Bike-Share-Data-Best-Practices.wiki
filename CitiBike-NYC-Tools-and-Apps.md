@@ -5,7 +5,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [CitiBike Heat Map](http://experimenting.alastair.is/citibike/) by Alastair Coote
 * [CitiBike Stats](https://sites.google.com/site/citibikestats/) by Greg Estren
 * [CitiBikeData.com](http://citibikedata.com/) by Paddy Mullen
-* [data.citibik.es](http://data.citibik.es/) by Abe Stanway
+* [data.citibik.es](http://data.citibik.es/) - a historical Graphite instance by Abe Stanway
 * [Personal CitiBike Data tool](https://github.com/yahelc/personal-citibike-data)
 * [Watch New Yorkers Use CitiBike](http://www.theatlanticwire.com/national/2013/05/new-york-citibike-map/65738/) by The Atlantic Wire
 * [CitiBike Share Map](http://bikes.oobrien.com/newyork/) with histories and statistic by Oliver O'Brien
