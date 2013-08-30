@@ -16,7 +16,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [A dashboard showing the status for selected CitibikeNYC stations](http://github.com/edgar/citibikenyc_dashboard) by Edgar Gonzalez
 * [BikeShare.me](http://bikeshare.me) by Chris Zarate (mobile-optimized availability dashboard)
 * [Citibike Aggregator](https://github.com/adamldavid/citibike_aggregator) by Adam David 
-* [WideWorld](http://wideworld.media.mit.edu/nyc) by Adam Gluck a multi-modal tool for Citibike and Subway
+* [WideWorld](http://wideworld.media.mit.edu/nyc) by Brandon Martin-Anderson a multi-modal tool for Citibike and Subway
 * [Bike and Station Usage Visualization](http://jehiah.cz/citibikenyc) by Jehiah Czebotar
 * [HTML5 App. Nice docks map. Share your rides with your friends](http://nyc.bikeplusapp.com) by Fabrizio Giordano
 * [Heatmap showing availability/docks](http://www.peterdrier.com/citiheat/) by Peter Drier
