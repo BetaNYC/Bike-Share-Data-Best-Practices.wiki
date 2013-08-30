@@ -45,3 +45,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 
 ## Safety Data
 * [NYC CrashMapper](http://nyc.crashmapper.com/about)
+
+## Related Resources
+
+* [Realtime Bikeshare Prediction Project](https://github.com/dssg/bikeshare)
