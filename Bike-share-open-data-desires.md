@@ -1,47 +1,12 @@
-This is a listing of bike share open data best practices and desires. To improve this page, research other [Bike Share Data Systems](https://github.com/noneck/CitiBike-OpenData-Law/wiki/Bike-Share-Data-Systems) and integrate insights into this page. Don't forget to cite which cities are leading the way. If you are interested in looking at a sample bike share data schema, visit [[Bike Share Open Data Schema]].
+## Introduction 
+Currently in NYC, there are two efforts underway to build a foundation of bike share open data. First, BetaNYC and NYU Rudin are hosting a monthly hacknight around #BikeNYC data. Second, there is a pending bill in City Council to open up trip data on a quarterly basis. All of this is just a start. 
 
-# Currently, the bill asks for...
+To have the best informed position on what data to desire, this page is designed outline bike share best practices and who is sharing that data. Collectively, this page should be a listing of bike share data best practices and desires. 
 
-## When it should take affect
-* 90 Days, with 90 Days after 1 Jan 2014 being the first day data is required to be published.
-
-## Frequency of Data Refresh
-* Quarterly
-
-## Format of the data
-* a commonly available non-proprietary format or spreadsheet format that is suitable for analysis
-
-## Trip Duration Data
-* start date and time, 
-* end date and time
-* start station
-* end station, 
-* bike number
-* membership type
-
-
-***
-
-
-# The bill should be asking for...
-
-## First...
-The bill shouldn't legislate specific formats. The bill should bring CitiBike Data (Availability, Performance,  Usage, and Historical) into line with the City's existing open data law, [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml).   
-
-## When it should take affect
-* Law should take effective immediately. Within 30 days of passing, the first disclosure of data (a subset of data should be prioritized). Within 90 Days of passing, all data should be available in download. Within 120 days, implementation of an API. If these deadlines are unachievable, a report must tell the public a timeline for access to this data.
-
-## Frequency of Data Refresh
-* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface) as defined by [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml), section 23-505.
-
-## Format of the data
-* A website and a commonly available non-proprietary format via programatic access, as defined via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml) Section 23-501.
-* All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502 license.
-* Data set policy and technical standards should fall inline with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-505. 
+To improve this page, research other [[Bike Share Data Systems]] and integrate insights into this page. Don't forget to cite which cities are leading the way. If you are interested in looking at a sample bike share data schema, visit [[Bike Share Open Data Schema]].
 
 ## System Data we would like to see...
-
-### In general, we would like historical data since the program launched.
+In general, we would like historical data since the program launched.
 
 ### Trip Duration Data (Looking at Boston)
 * Trip ID
@@ -54,7 +19,6 @@ The bill shouldn't legislate specific formats. The bill should bring CitiBike Da
 * Zipcode of ride (of registered user)
 * Age of rider (of registered user)
 * Gender of rider (of registered user)
-
 
 ### Station Information, Status, & Capacity (Looking to Paris)
 * Station Number
@@ -104,8 +68,6 @@ The bill shouldn't legislate specific formats. The bill should bring CitiBike Da
 * Rebalancing - Number of Times Bicycles Picked up and dropped off at Stations
 * Customer Service Calls - Number of Incoming Calls and Lost Calls
 
-***
-
 ## Other NYC Bike Data that should be open as part of the NYC bike ecosystem.
 
 ### City Bike Map Data
@@ -125,3 +87,17 @@ The bill shouldn't legislate specific formats. The bill should bring CitiBike Da
 ### Bicycle Ridership Statistics
 * Bicycle "Cycle counts" in a geo tagged and open format.
 * Bicycle Screen line counts in a geo tagged and an open format.
+
+## The any Open Data Bike bill should be asking for...
+
+### Formats
+The bill shouldn't legislate specific formats. The bill should bring CitiBike Data (Availability, Performance,  Usage, and Historical) into line with the City's existing open data law, [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml).
+* A website and a commonly available non-proprietary format via programatic access, as defined via [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml) Section 23-501.
+* All Citi Bike data should fall under compliance of [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-502 license.
+* Data set policy and technical standards should fall inline with [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml)'s 23-505. 
+
+### When it should take affect
+* Law should take effective immediately. Within 30 days of passing, the first disclosure of data (a subset of data should be prioritized). Within 90 Days of passing, all data should be available in download. Within 120 days, implementation of an API. If these deadlines are unachievable, a report must tell the public a timeline for access to this data.
+
+### Frequency of Data Refresh
+* As near to realtime as possible via an [API](http://en.wikipedia.org/wiki/Application_programming_interface) as defined by [NYC Local Law 11 of 2012](http://www.nyc.gov/html/doitt/html/open/local_law_11_2012.shtml), section 23-505.
