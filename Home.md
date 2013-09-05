@@ -1,4 +1,4 @@
-# Welcome to the Bike Share Data Best Practices wiki!
+## Welcome to the Bike Share Data Best Practices wiki!
 
 As active cyclists and open data nurds, we want to ensure that NYC has the best possible bike share open data system. Use this wiki to aggregate bicycle open data best practices and bike share open data best practices.
 
