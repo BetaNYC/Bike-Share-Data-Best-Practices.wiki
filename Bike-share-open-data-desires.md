@@ -23,6 +23,7 @@ In general, we would like historical data since the program launched.
 ### Station Information, Status, & Capacity (Looking to Paris)
 * Station Number
 * Station Name
+* Station Name (Secondary)
 * Station Address
 * Station Position (lat / Lng)
 * Station Payment Terminal Availability - Does the station have the ability to process credit/debit cards.
