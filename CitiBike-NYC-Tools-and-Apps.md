@@ -41,12 +41,15 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [WideWorld Route Planner](https://play.google.com/store/apps/details?id=edu.mit.media.wideworld) by Brandon Martin-Anderson (Android)
 
 ## BikeNYC apps
-
 * [Ride the City](http://www.ridethecity.com)
 
 ## Safety Data
 * [NYC CrashMapper](http://nyc.crashmapper.com/about)
 
 ## Related Resources
-
 * [Realtime Bikeshare Prediction Project](https://github.com/dssg/bikeshare)
+
+## CitiBike Desires (or Data/Apps We Can Make)
+* TripModeler: What if we try assuming/estimating an average trip length, use the station dock counts, average speed of the bikes, and terrain - then we could try to model what trips are likely (based on current state of the docks).
+* ShareMyTrips: A platform for getting people to share their trips, either by copying and pasting from CitiBike or from drawing on a map, or by offering their openPaths data or something like that.
+* OpenDock: Crowdsourcing app to verify dock counts?
