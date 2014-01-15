@@ -22,6 +22,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * [Heatmap showing availability/docks](http://www.peterdrier.com/citiheat/) by Peter Drier
 * [Aggregated System level Data](https://docs.google.com/spreadsheet/ccc?key=0Aqw90KpnHC73dHBZVlhtZF9vOS0tVUhTOEtWT1YzTlE&usp=sharing) by Peter Drier
 * [Bike Report](https://github.com/afeld/bike-report) by Aidan Feldman
+* http://www.mvjantzen.com/blog/?p=4029
 
 ## NYC Government or Bike Share NYC LLC Data Feeds
 
@@ -39,6 +40,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * CycleFinder by PBSC Urban Solutions (iOS)
 * [NYC Bike Plus App](http://nyc.bikeplusapp.com) by Fabrizio Giordano (HTML5)
 * [WideWorld Route Planner](https://play.google.com/store/apps/details?id=edu.mit.media.wideworld) by Brandon Martin-Anderson (Android)
+* [Citibike for travelers](https://itunes.apple.com/us/app/nyc-citi-bike-for-travelers/id673646206?mt=8)
 
 ## BikeNYC apps
 * [Ride the City](http://www.ridethecity.com)
@@ -48,6 +50,10 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 
 ## Related Resources
 * [Realtime Bikeshare Prediction Project](https://github.com/dssg/bikeshare)
+
+## Outcomes of BetaNYC citibike / bikeNYC hacknights
+* http://apartable.com/new-york-city
+* [Citibike on Brian Lehrer](http://openplans.org/2013/06/talking-citibike-data-with-brian-lehrer/)
 
 ## CitiBike Desires (or Data/Apps We Can Make)
 * TripModeler: What if we try assuming/estimating an average trip length, use the station dock counts, average speed of the bikes, and terrain - then we could try to model what trips are likely (based on current state of the docks).
