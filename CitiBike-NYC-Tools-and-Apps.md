@@ -50,6 +50,7 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 
 ## Related Resources
 * [Realtime Bikeshare Prediction Project](https://github.com/dssg/bikeshare)
+* [Bike Sharing Data Hackpad](https://bikesharingdata.hackpad.com): A wiki moderated by Steven Vance in Chicago featuring links to maps, visualizations, and tools from around the United States.
 
 ## Outcomes of BetaNYC citibike / bikeNYC hacknights
 * http://apartable.com/new-york-city
@@ -59,6 +60,3 @@ In leu of an official CitiBike open data portal. Citizens are building their own
 * TripModeler: What if we try assuming/estimating an average trip length, use the station dock counts, average speed of the bikes, and terrain - then we could try to model what trips are likely (based on current state of the docks).
 * ShareMyTrips: A platform for getting people to share their trips, either by copying and pasting from CitiBike or from drawing on a map, or by offering their openPaths data or something like that.
 * OpenDock: Crowdsourcing app to verify dock counts?
-
-## National resources
-* [Bike Sharing Data Hackpad](https://bikesharingdata.hackpad.com): A wiki moderated by Steven Vance in Chicago featuring links to maps, visualizations, and tools from around the United States.
