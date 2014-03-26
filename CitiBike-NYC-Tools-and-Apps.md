@@ -57,6 +57,7 @@ If you are a technical minded and want to join an email list dedicated to Citi B
 ## Outcomes of BetaNYC citibike / bikeNYC hacknights
 * http://apartable.com/new-york-city
 * [Citibike on Brian Lehrer](http://openplans.org/2013/06/talking-citibike-data-with-brian-lehrer/)
+* [Bike collision analysis since CitiBike launch](http://29degreesnorth.blogspot.com/2013/11/has-number-of-bike-collisions-increased.html)
 
 ## CitiBike Desires (or Data/Apps We Can Make)
 * TripModeler: What if we try assuming/estimating an average trip length, use the station dock counts, average speed of the bikes, and terrain - then we could try to model what trips are likely (based on current state of the docks).
