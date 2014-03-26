@@ -1,5 +1,7 @@
 In leu of an official CitiBike open data portal. Citizens are building their own open data systems. This is a collection of official and unofficial CitiBike NYC apps or tools. ( _On [[Bike Share data tools and visualizations]] you will find a collection of other bike share tools and apps. A majority of them are open source._ ) 
 
+If you are a technical minded and want to join an email list dedicated to Citi Bike/BikeNYC hack, join the [CitiBike Hacker email list](https://groups.google.com/forum/#!forum/citibike-hackers).
+
 ## Citibike Citizen Built Tools
 
 * [CitiBike Heat Map](http://experimenting.alastair.is/citibike/) by Alastair Coote
