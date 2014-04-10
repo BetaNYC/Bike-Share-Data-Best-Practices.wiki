@@ -16,7 +16,7 @@ In general, we would like historical data since the program launched.
 * End station location
 * Bike number
 * membership type
-* Zipcode of ride (of registered user)
+* Zipcode of rider (of registered user)
 * Age of rider (of registered user)
 * Gender of rider (of registered user)
 
@@ -31,8 +31,8 @@ In general, we would like historical data since the program launched.
 * Installed Status - Yes / No (Looking at Boston)
 * Installed Date (Looking at Boston)
 * Removal Date
-* Installed Type - Permeant / Temporary  (Looking at Boston)
-* Station Public - If the bike is available to the general public. For bike stations that are part of the system but are locked off to the public. Industrial, Police, or Military installations.
+* Installed Type - Permanent / Temporary  (Looking at Boston)
+* Station Public - If the station is available to the general public. For bike stations that are part of the system but are locked off to the public. Industrial, Police, or Military installations.
 * Station Status (Open / Closed)
 * Station Stands Total
 * Station Stands Available
