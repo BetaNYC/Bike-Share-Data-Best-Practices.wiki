@@ -37,7 +37,7 @@ If you are a technical minded and want to join an email list dedicated to Citi B
 
 * Official CitiBike App (iOS, Android)
 * Bicyclette by Nicolas Bouilleaud (iOS)
-* NYC BikeShare by Pliable Matter (iOS)
+* [NYC BikeShare](http://bikeshareapp.com/) by Pliable Matter (iOS)
 * Spotcycle by 8D Technologies (iOS, Android)
 * CycleFinder by PBSC Urban Solutions (iOS)
 * [NYC Bike Plus App](http://nyc.bikeplusapp.com) by Fabrizio Giordano (HTML5)
