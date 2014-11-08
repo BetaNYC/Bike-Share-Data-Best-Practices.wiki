@@ -25,7 +25,7 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 * Systems Data Page: http://hubwaydatachallenge.org
 * Data being shared: Null
 
-### Metro Boston / Brookline / Cambridge / Summerville, MA
+### Metro Boston / Brookline / Cambridge / Somerville, MA
 * Website: http://www.thehubway.com
 * Systems Data Page: http://hubwaydatachallenge.org/data-api/
 * Data being shared: Via API or Bulk download - Station, Trip, Station Capacity, Station Status
