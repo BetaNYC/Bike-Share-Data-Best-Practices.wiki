@@ -35,6 +35,11 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 * Systems Data Page: http://www.capitalbikeshare.com/system-data and  http://cabidashboard.ddot.dc.gov/CaBiDashboard/#Home and http://www.capitalbikeshare.com/data/stations/bikeStations.xml
 * Data being shared: Survey Data, Ridership, Fleet Performance and Safety, Customer Service, Membership
 
+### Minneapolis-St. Paul, MN
+* Website: https://www.niceridemn.org/
+* Systems Data Page: https://www.niceridemn.org/data/
+* Data being shared: Trip, Station Location, Membership
+
 ## International Locations
 
 ### Melbourne, AU
