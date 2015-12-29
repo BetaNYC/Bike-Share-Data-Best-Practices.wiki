@@ -12,8 +12,8 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 
 ### Chicago, IL
 * Website: http://www.divvybikes.com
-* Systems Data Page: Null
-* Data being shared: Null
+* Systems Data Page: http://www.divvybikes.com/data
+* Data being shared: Trip, Station, Membership, Ridership
 
 ### New York City, NY
 * Website: http://www.citibikenyc.com/
@@ -22,8 +22,8 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 
 ### Chattanooga, TN
 * Website: http://www.bikechattanooga.com
-* Systems Data Page: http://hubwaydatachallenge.org
-* Data being shared: Null
+* Systems Data Page: http://hubwaydatachallenge.org and https://data.chattlibrary.org/Transportation/Bike-Chattanooga-Trip-Data/8yba-nwv8
+* Data being shared: Trip, Station, Membership
 
 ### Metro Boston / Brookline / Cambridge / Somerville, MA
 * Website: http://www.thehubway.com
