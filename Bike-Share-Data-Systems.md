@@ -22,7 +22,8 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 
 ### Chattanooga, TN
 * Website: http://www.bikechattanooga.com
-* Systems Data Page: http://hubwaydatachallenge.org and  https://data.chattlibrary.org/Transportation/Bike-Chattanooga-Trip-Data/8yba-nwv8
+* Systems Data Page: http://hubwaydatachallenge.org and
+  https://data.chattlibrary.org/Transportation/Bike-Chattanooga-Trip-Data/8yba-nwv8
 * Data being shared: Trip, Station, Membership
 
 ### Metro Boston / Brookline / Cambridge / Somerville, MA
