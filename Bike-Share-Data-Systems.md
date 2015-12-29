@@ -41,6 +41,11 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 * Systems Data Page: https://www.niceridemn.org/data/
 * Data being shared: Trip, Station Location, Membership
 
+### San Francisco Bay Area, CA
+* Website: http://www.bayareabikeshare.com/
+* Systems Data Page: http://www.bayareabikeshare.com/open-data
+* Data being shared: Trip, Station, Membership, Weather, Bike and Dock Availability
+
 ## International Locations
 
 ### Melbourne, AU
