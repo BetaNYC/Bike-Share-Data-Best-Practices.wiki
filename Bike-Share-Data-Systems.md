@@ -12,7 +12,7 @@ This is a listing of Bike Share data portals. It should list the city, link to t
 
 ### Chicago, IL
 * Website: http://www.divvybikes.com
-* Systems Data Page: http://www.divvybikes.com/data
+* Systems Data Page: https://divvybikes.com/system-data
 * Data being shared: Trip, Station, Membership, Ridership
 
 ### New York City, NY
